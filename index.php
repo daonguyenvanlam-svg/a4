@@ -26,7 +26,7 @@
             <a href="index.php" class="logo">Regal<span>Collection</span></a>
             <ul class="nav-links">
                 <li><a href="index.php" class="active">Home</a></li>
-                <li><a href="#collections">Collections</a></li>
+                <li><a href="collections.html">Collections</a></li>
                 <li><a href="blog/index.html">Blogs</a></li>
                 <li><a href="privacy-policy.html">Privacy Policy</a></li>
                 <li><a href="terms.html">Terms & Conditions</a></li>
@@ -49,7 +49,7 @@
                 <h1>Heritage Leather. Crafted for Generations.</h1>
                 <p class="hero-desc">Discover our collection of hand-stitched, vegetable-tanned leather handbags and travel goods. Built on centuries-old Italian tannery traditions, designed for modern silhouettes.</p>
                 <div class="hero-btns">
-                    <a href="#collections" class="btn btn-primary">Explore Collection</a>
+                    <a href="collections.html" class="btn btn-primary">Explore Collection</a>
                     <a href="blog/index.html" class="btn btn-secondary">Read Journal</a>
                 </div>
             </div>
@@ -169,7 +169,7 @@
                 <h4>Menu</h4>
                 <ul>
                     <li><a href="index.php">Home</a></li>
-                    <li><a href="#collections">Collections</a></li>
+                    <li><a href="collections.html">Collections</a></li>
                     <li><a href="blog/index.html">Blogs / Journal</a></li>
                 </ul>
             </div>
